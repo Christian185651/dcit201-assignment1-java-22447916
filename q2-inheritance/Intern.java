@@ -1,3 +1,4 @@
+//inheritance ,transport fares GBLI CHRISTIAN TETTEH 22447916
 class Intern extends Employee {
 
     public Intern(String name, String staffId) {
