@@ -1,3 +1,4 @@
+// EmailNotification abstract class GBLI CHRISTIAN TETTEH 22447916
 public class EmailNotification extends Notification
         implements Schedulable {
 
