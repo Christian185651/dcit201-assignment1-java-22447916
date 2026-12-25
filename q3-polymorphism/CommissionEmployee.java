@@ -1,3 +1,4 @@
+//commissionEmployee polymorphism GBLI CHRISTIAN TETTEH 22447916
 class CommissionEmployee extends Employee {
     private double salesTotal;
     private double commissionRate;
