@@ -1,4 +1,4 @@
-//momo wallet     GBLI CHRISTIAN TETTEH 22447916
+//momo wallet     GBLI CHRISTIAN TETTEH  22447916
 public class MoMoWallet {
     public static void main(String[] args) {
         
