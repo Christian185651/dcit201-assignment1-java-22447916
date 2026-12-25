@@ -1,3 +1,4 @@
+//wallet test GBLI CHRISTIAN TETTEH 22447916
 public class WalletTest {
     public static void main(String[] args) {
         // Create two valid wallets
